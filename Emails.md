@@ -1,0 +1,1 @@
+Emails are sent via the in-built system, you can amend the layout, styles and templates via System Settings > Mail Templates.
